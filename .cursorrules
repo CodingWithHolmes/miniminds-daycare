@@ -1,0 +1,62 @@
+# Mini Minds Daycare Center Website - Development Rules
+
+## Project Overview
+- Single-page website for daycare center business
+- Hosted on GitHub Pages
+- Minimal, clean, professional, and modern design
+- No clunky or outdated feel
+- Family-friendly and welcoming aesthetic
+
+## Technology Stack
+- **Primary**: HTML, CSS, JavaScript (static site for GitHub Pages compatibility)
+
+## Design Principles
+- **Minimal**: Clean layouts with plenty of white space
+- **Professional**: Modern typography and color schemes
+- **Family-friendly**: Warm, welcoming colors and imagery
+- **Mobile-first**: Responsive design that works on all devices
+- **Fast loading**: Optimized images and minimal dependencies
+- **Accessible**: WCAG compliant for all users
+
+## Code Standards
+- Use semantic HTML5 elements
+- CSS: Use modern CSS with flexbox/grid, avoid heavy frameworks
+- JavaScript: Vanilla JS preferred, minimal dependencies
+- Images: Optimize for web, use appropriate formats (WebP when possible)
+- File naming: kebab-case for files and folders
+- Comments: Clear, concise comments for complex sections
+
+## File Structure
+```
+/
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── main.js
+├── images/
+│   ├── facility/
+│   ├── activities/
+│   └── icons/
+└── README.md
+```
+
+## Features to Implement
+1. **Header**: Daycare center name with contact info and hours
+2. **About**: Information about the daycare, philosophy, and staff
+3. **Programs**: Age groups, curriculum, and activities offered
+4. **Gallery**: Photos of the facility, activities, and happy children
+5. **Testimonials**: Parent reviews and testimonials
+6. **Contact**: Prominent contact information, location, and enrollment details
+7. **Mobile responsive**: Works perfectly on all screen sizes
+
+## Performance Goals
+- Page load time < 3 seconds
+- Optimized images (max 500KB each)
+- Minimal JavaScript bundle
+- Fast scrolling and smooth animations
+
+## Browser Support
+- Modern browsers (Chrome, Firefox, Safari, Edge)
+- Mobile browsers (iOS Safari, Chrome Mobile)
+- Graceful degradation for older browsers 
